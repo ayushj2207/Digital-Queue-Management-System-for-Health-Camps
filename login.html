@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in · DQMS</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/auth.js"></script>
+</head>
+<body class="login-body">
+<div class="login-wrap">
+  <div class="card pad login-card">
+    <div class="brand" id="brand"></div>
+    <h2>Sign in</h2>
+    <p class="muted">Use your role account to open your dashboard.</p>
+    <form id="loginForm" class="form" style="grid-template-columns:1fr;margin-top:16px" novalidate>
+      <div class="field"><label for="u">Username</label><input class="input" id="u" autocomplete="username" autofocus></div>
+      <div class="field"><label for="p">Password</label><input class="input" id="p" type="password" autocomplete="current-password"></div>
+      <div class="login-err" id="err" role="alert"></div>
+      <button class="btn primary lg" type="submit">Sign in</button>
+    </form>
+    <p class="hint" style="margin-top:14px"><a href="display.html">View the Public Display Board</a> – no login needed.</p>
+  </div>
+  <div class="card pad">
+    <b>Demo accounts</b> <span class="muted">(click to fill)</span>
+    <div class="table-wrap"><table id="creds"></table></div>
+  </div>
+</div>
+<script src="js/common.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>
